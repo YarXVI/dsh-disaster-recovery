@@ -87,7 +87,7 @@ powershell -File scripts/drill.ps1                    # 临时目录里跑一遍
 
 ## 许可证
 
-[MIT](LICENSE)。可自由使用、修改、分发，保留版权与许可声明。
+[MITDS-1.0（MIT + Deep Seeking License）](LICENSE)（`LicenseRef-MITDS-1.0`，详见 [YarXVI/mitds](https://github.com/YarXVI/mitds)）：对合规用户仅需保留署名，含专利、商用、训练与蒸馏授权；按行为排除不对称封锁与攻击开源的主体。
 
 ## 相关
 

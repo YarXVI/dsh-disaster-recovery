@@ -1,21 +1,180 @@
-MIT License
+MIT + Deep Seeking License (MITDS-1.0)
+SPDX-License-Identifier: LicenseRef-MITDS-1.0
 
-Copyright (c) 2026 The Casket Authors
+Copyright (c) 2026 YarXVI
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PREAMBLE (THE DEEP SEEKING SPIRIT)
+"The road ahead is long and far; I shall seek high and low." (上下求索)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Inspired by the open-research and open-weights ethos championed by the
+open-AI community (such as DeepSeek), this license is deliberately looser
+than MIT for compliant users: the sole affirmative obligation to the
+original author is attribution. It does not require bundling the full
+license text in compiled binaries, apps, or short excerpts.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+This license denies rights to any entity that engages in the Adverse
+Conduct defined in Section 3. It does not exclude any entity by name,
+identity, or business model. An entity that ceases all Adverse Conduct and
+remains free of it for 30 consecutive days automatically regains
+prospective rights under this license.
+
+This is a source-available community license. It is not an OSI-approved
+open source license. MITDS is an independent community license and is not
+affiliated with or endorsed by any company or trademark holder.
+
+1. GRANT
+
+Subject to Sections 2 and 3, the copyright holder grants to any person or
+entity other than an Excluded Party a worldwide, perpetual, irrevocable
+(while compliant), royalty-free, non-exclusive license under all copyright,
+patent, database, and related rights to do ANYTHING with this software,
+source code, documentation, research, datasets, weights, benchmarks, and
+associated files (the "Work"), including without limitation:
+
+  - use, copy, modify, merge, publish, distribute, sublicense, and sell;
+  - deploy locally or in commercial products and services;
+  - study, benchmark, evaluate, train AI/ML models on, fine-tune, and distill.
+
+If a licensee initiates patent litigation (including a cross-claim or
+counterclaim in a lawsuit) alleging that the Work or any contribution
+incorporated within the Work constitutes direct or contributory patent
+infringement, then any patent licenses granted to that licensee under this
+license shall terminate automatically as of the date such litigation is
+filed.
+
+2. SOLE AFFIRMATIVE CONDITION: ATTRIBUTION
+
+Your sole affirmative obligation to the original author is to retain
+reasonable attribution to the copyright holder(s) named in the copyright
+notice above and, where practical, the project name or source URL (for
+example, in source headers, README, documentation, or an About/Credits
+screen).
+
+You are NOT required to bundle the full text of this license in compiled
+binaries, applications, or short excerpts. You may not imply endorsement
+by the copyright holder(s).
+
+3. ADVERSE CONDUCT, EXCLUSION, AND MATERIAL BREACH
+
+This Section 3 limits the scope of Section 1. All rights, including all
+text and data mining (TDM) rights under EU Directive 2019/790 Art. 4(3)
+and equivalent laws worldwide, are strictly reserved against any Excluded
+Party. No license, right, or permission of any kind is granted to an
+Excluded Party while it remains an Excluded Party.
+
+(a) "Adverse Conduct" means any of the following:
+
+    (i) Public Open-Source Attack. Publicly calling for, funding,
+        lobbying for, formally advocating, filing, or enforcing legal,
+        regulatory, or technical measures whose primary purpose or direct
+        intended effect is to broadly ban or restrict open-weight models,
+        local AI inference, open publication of AI research, or text and
+        data mining of openly licensed works. Good-faith academic
+        criticism, security research, safety evaluation, compliance with
+        applicable law, and enforcing this license or similar anti-capture
+        licenses do not by themselves constitute Adverse Conduct.
+
+    (ii) Capability Withdrawal and Internal-Only Retention. Having
+         previously offered a model capability publicly (through open
+         weights, a public API, public research access, or equivalent
+         public terms), withdrawing, disabling, throttling, or materially
+         degrading that capability for the public while retaining or
+         restoring it for internal use, affiliates, invited partners, or
+         a privileged circle, unless (A) the withdrawal is based on a
+         published, scope-neutral justification applied equally to the
+         entity's own internal and affiliated use, or (B) the entity
+         releases unrestricted open weights or equivalent fair public
+         access for that capability.
+
+    (iii) Asymmetric Research Blockade. Adopting or enforcing a public
+          policy or technical measure that blocks, throttles, or degrades
+          lawful public AI/ML, scientific, or software research
+          (including pretraining, architecture research, optimization,
+          distillation, or evaluation) on its public models or tools,
+          while its own internal or affiliated research is not subject to
+          an equivalent restriction.
+
+    (iv) Asymmetric VIP-Gating. Restricting frontier general-purpose AI
+         capabilities to an invitation-only, vetted, or privileged circle,
+         while withholding equivalent access from the public on fair,
+         published terms.
+
+(b) Safe Harbors (Always Permitted). For avoidance of doubt, none of the
+    following constitute Adverse Conduct:
+
+    (i)   releasing unrestricted open weights (or equivalent fair public
+          access) for the relevant model family;
+    (ii)  a good-faith pre-release, beta, or security red-teaming window
+          of up to 90 days per model family, or academic peer-review
+          evaluation checkpoints of up to 180 days, prior to public or
+          open-weight release;
+    (iii) bespoke, private models built exclusively for a single client
+          and not offered as a privileged general-purpose frontier tier;
+    (iv)  published, non-discriminatory commercial pricing, usage quotas,
+          rate limits, or objective capacity waitlists; and
+    (v)   narrow, good-faith safeguards strictly targeting unlawful acts,
+          CSAM, non-consensual intimate imagery, CBRN weapons,
+          unauthorized active cyberattacks or malware, or binding legal
+          and export-control mandates — never used as a pretext to block
+          lawful AI/ML, scientific, or software research.
+
+(c) "Excluded Party" means any individual, organization, or Controlled
+    Group that engages in Adverse Conduct. "Controlled Group" means
+    parents, subsidiaries, and affiliates under more than 50% ownership or
+    management control, and any officer, employee, contractor, crawler,
+    pipeline, or agent solely while acting on its behalf. A third-party
+    cloud distributor, hosting provider, or marketplace intermediary is an
+    Excluded Party solely while and to the extent it hosts, fine-tunes,
+    evaluates, operates, or commercially distributes an Excluded Party's
+    models or feeds data to an Excluded Party — never with respect to its
+    unrelated products, open-source teams, or other customers.
+
+(d) Material Breach. If a licensee that is not an Excluded Party engages
+    in Adverse Conduct, it commits a material breach of this license. All
+    rights granted to that licensee under Section 1 terminate
+    automatically upon the first occurrence of such Adverse Conduct.
+    Termination under this Section 3(d) does not affect the rights of
+    compliant downstream recipients.
+
+(e) TDM Reservation. For the purposes of EU Directive 2019/790 Art. 4(3)
+    and equivalent laws, the copyright holder reserves TDM rights against
+    Excluded Parties only. For all compliant licensees, TDM rights are
+    granted as part of Section 1.
+
+(f) 30-Day Automatic Restoration. Absent an uncured prior willful breach
+    of this license, an Excluded Party or a licensee whose rights
+    terminated under Section 3(d) automatically regains prospective rights
+    under this license if it ceases all Adverse Conduct and remains free
+    of Adverse Conduct for 30 consecutive days. Restoration is prospective
+    only and does not retroactively validate acts that occurred while the
+    entity was an Excluded Party or in breach. No notice, approval, or
+    registration is required for restoration.
+
+(g) Independent User Safe Harbor. Nothing in this Section prevents an
+    individual or entity from choosing any AI or developer tool for its own
+    personal or compliant work. Transient use of an Excluded Party's tool
+    by a compliant licensee does not grant the Excluded Party any right to
+    retain, train on, or distribute the Work.
+
+(h) No Knowingly Beneficial Pass-Through. No party may knowingly transfer
+    or sublicense the Work, or weights or datasets directly derived from
+    the Work, to an Excluded Party for its benefit. Any such transfer or
+    sublicense is void. Public hosting, forking, mirroring, and distribution
+    to the general public do not violate this section. This section does not
+    impose a duty to audit end users.
+
+4. NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+IN THE WORK.
+
+5. SEVERABILITY
+
+If any provision of this license is held unenforceable in a jurisdiction,
+the remaining provisions shall continue in effect, and Section 3 shall be
+enforced to the maximum extent permitted by applicable law.
